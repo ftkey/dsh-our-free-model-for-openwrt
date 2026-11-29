@@ -1,7 +1,7 @@
 {
-  "version": "2.9.1",
+  "version": "2.9.2",
   "channel": "openwrt",
   "source": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-  "sourceSha": "b63f38a9bdb3a91c193e963397a268575ee5c50e",
-  "builtAt": "2026-11-28T08:00:10.803Z"
+  "sourceSha": "bfa963dcc2ac8a84f2ec8384cd4e1fd5f2f8c2ac",
+  "builtAt": "2026-11-29T07:40:15.128Z"
 }
