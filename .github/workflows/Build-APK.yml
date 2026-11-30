@@ -7,9 +7,9 @@ on:
     - cron: '17 0 * * *'
   push:
     # 推送到 main 不再触发编译，避免每次提交都占用构建资源；只保留版本标签。
-    tags: ['v*']
+标签: ['v*']
   pull_request:
-    branches: [main]
+分支: [main]
   workflow_dispatch:
     inputs:
       package_format:
@@ -93,6 +93,7 @@ jobs:
           repository: Ebony-Vinyl/dsh-our-free-model
           path: .upstream
           persist-credentials: false
+          submodules: recursive   # 关键：递归克隆子模块
 
       - name: 安装同步工具
         if: steps.mode.outputs.enabled == 'true'
